@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "forge-ollama"
+version = "0.1.0"
+description = "Friendly CLI model manager for Ollama"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Forged Logic"}]
+keywords = ["ollama", "llm", "cli", "model", "manager"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://forgedlogic.dev"
+Repository = "https://github.com/forgedlogicdev/forge-ollama"
+
+[project.scripts]
+forge-ollama = "forge_ollama:main"
